@@ -3,7 +3,7 @@
 Tugas Besar Sistem Tertanam - Kelompok 7
 
 Anggota Kelompok: 
-1. Arsyaq Sajidurrahman - 101022400095
+1. Arsyaq Sajidurrahman - 101022400107
 2. Muhammad Zaki Ghifari - 101022400143
 3. Zahra Siti Nur Assyifa - 101022400095
 
